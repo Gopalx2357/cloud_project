@@ -4,7 +4,7 @@
 
 Cloud cost intelligence, deterministic service/deployment model advisor, and 24-hour elasticity & SLA breach simulator built for **ABES Cloud Hackathon 2026**.
 
-**Author:** Gopal Yadav  
+**Author:** Sri Krishna Gopal Yadav  
 **Roll No:** `2500320101180`
 
 ## Features
