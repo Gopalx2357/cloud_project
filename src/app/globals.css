@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+  --color-obsidian: #101010;
+  --color-charcoal: #191919;
+  --color-graphite: #242424;
+  --color-ivory: #f2eee6;
+  --color-stone: #a6a098;
+  --color-orange: #ff5722;
+  --color-amber: #ffb547;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #101010;
+  --bg-charcoal: #191919;
+  --bg-graphite: #242424;
+  --text-ivory: #f2eee6;
+  --text-stone: #a6a098;
+  --accent-orange: #ff5722;
+  --accent-amber: #ffb547;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle 56px industrial hairline grid */
+.cw-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(242, 238, 230, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 238, 230, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Metallic ivory display text */
+.cw-text-metallic {
+  background: linear-gradient(180deg, #f2eee6 0%, #c8c1b6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Flat industrial panel */
+.cw-panel {
+  background: linear-gradient(180deg, rgba(31, 31, 31, 0.92), rgba(22, 22, 22, 0.96));
+  border: 1px solid rgba(242, 238, 230, 0.09);
+  border-radius: 4px;
+}
+
+/* Elevated hero / preview panel */
+.cw-panel-elevated {
+  background: linear-gradient(160deg, #272727, #1c1c1c);
+  border: 1px solid rgba(242, 238, 230, 0.13);
+  border-radius: 4px;
+  box-shadow:
+    0 24px 60px -28px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Range input styling */
+input[type="range"].cw-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(242, 238, 230, 0.14);
+  outline: none;
+}
+
+input[type="range"].cw-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #ff5722;
+  border: 1px solid #f2eee6;
+  cursor: pointer;
+}
+
+input[type="range"].cw-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #ff5722;
+  border: 1px solid #f2eee6;
+  cursor: pointer;
+}
+
+/* Isometric 3D hero animations */
+@keyframes cw-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes cw-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cw-pulse-trace {
+  0% {
+    stroke-dashoffset: 60;
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.35;
+  }
+}
+
+.cw-iso-float {
+  animation: cw-float 6s ease-in-out infinite;
+}
+
+.cw-orbit-spin {
+  animation: cw-spin-slow 28s linear infinite;
+}
+
+.cw-trace-line {
+  stroke-dasharray: 8 10;
+  animation: cw-pulse-trace 3.2s linear infinite;
+}
+
+/* Print / PDF Export styles */
+@media print {
+  header,
+  aside,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #101010 !important;
+    color: #f2eee6 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+/* Tabular numbers for telemetry */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
