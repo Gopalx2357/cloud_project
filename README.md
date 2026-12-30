@@ -11,7 +11,7 @@ Cloud cost advisor and 24-hour elasticity simulator comparing five simulated dep
 - **Project Name:** CLOUDWISE (ABES Cloud Hackathon 2026 — Problem 2)
 - **Author:** Gopal yadav
 - **Roll Number:** `2500320101180` (configured via `ROLL_NUMBER` environment variable)
-- **College Email:** `[Enter your college email]`
+- **College Email:** `[sri.25b01011179@abes.ac.in]`
 - **Tagline:** *"Every workload has an optimal cloud."*
 
 ## 3. System Parameters & ABES Cloud Rate Card
